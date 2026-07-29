@@ -12,7 +12,7 @@
 <div class="wp-block-group wb-banner-content" style="padding-top:0;padding-right:var(--wp--preset--spacing--40);padding-bottom:0;padding-left:var(--wp--preset--spacing--40)"><!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|80"}}}} -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:image {"id":2193,"sizeSlug":"large","linkDestination":"none","style":{"border":{"radius":{"topLeft":"17px","topRight":"17px","bottomLeft":"17px","bottomRight":"17px"}}}} -->
-<figure class="wp-block-image size-large has-custom-border"><img src="http://trends.test/wp-content/uploads/2026/07/about-con-1024x683.jpg" alt="" class="wp-image-2193" style="border-top-left-radius:17px;border-top-right-radius:17px;border-bottom-left-radius:17px;border-bottom-right-radius:17px"/></figure>
+<figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/about-con.jpg" alt="" class="wp-image-2193" style="border-top-left-radius:17px;border-top-right-radius:17px;border-bottom-left-radius:17px;border-bottom-right-radius:17px"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 

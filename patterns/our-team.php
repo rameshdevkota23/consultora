@@ -48,7 +48,7 @@
 
 <!-- wp:column {"verticalAlignment":"center","className":"has-box-shadow ","style":{"spacing":{"blockGap":"0","padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}},"border":{"radius":{"topLeft":"20px","topRight":"20px","bottomLeft":"20px","bottomRight":"20px"}}},"backgroundColor":"primary"} -->
 <div class="wp-block-column is-vertically-aligned-center has-box-shadow has-primary-background-color has-background" style="border-top-left-radius:20px;border-top-right-radius:20px;border-bottom-left-radius:20px;border-bottom-right-radius:20px;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)"><!-- wp:image {"id":2193,"width":"auto","height":"268px","aspectRatio":"0.9709819813300529","scale":"cover","sizeSlug":"medium","linkDestination":"none","align":"center","style":{"border":{"radius":{"topLeft":"11px","topRight":"11px","bottomLeft":"11px","bottomRight":"11px"}}}} -->
-<figure class="wp-block-image aligncenter size-medium is-resized has-custom-border"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/about-con-300x200.jpg" alt="" class="wp-image-2193" style="border-top-left-radius:11px;border-top-right-radius:11px;border-bottom-left-radius:11px;border-bottom-right-radius:11px;aspect-ratio:0.9709819813300529;object-fit:cover;width:auto;height:268px"/></figure>
+<figure class="wp-block-image aligncenter size-medium is-resized has-custom-border"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/about-con.jpg" alt="" class="wp-image-2193" style="border-top-left-radius:11px;border-top-right-radius:11px;border-bottom-left-radius:11px;border-bottom-right-radius:11px;aspect-ratio:0.9709819813300529;object-fit:cover;width:auto;height:268px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}},"typography":{"fontSize":"22px","textAlign":"center"}}} -->
@@ -62,7 +62,7 @@
 
 <!-- wp:column {"verticalAlignment":"center","className":"has-box-shadow ","style":{"spacing":{"blockGap":"0","padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}},"border":{"radius":{"topLeft":"20px","topRight":"20px","bottomLeft":"20px","bottomRight":"20px"}}},"backgroundColor":"primary"} -->
 <div class="wp-block-column is-vertically-aligned-center has-box-shadow has-primary-background-color has-background" style="border-top-left-radius:20px;border-top-right-radius:20px;border-bottom-left-radius:20px;border-bottom-right-radius:20px;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)"><!-- wp:image {"id":2161,"width":"auto","height":"268px","aspectRatio":"0.9709819813300529","scale":"cover","sizeSlug":"medium","linkDestination":"none","align":"center","style":{"border":{"radius":{"topLeft":"11px","topRight":"11px","bottomLeft":"11px","bottomRight":"11px"}}}} -->
-<figure class="wp-block-image aligncenter size-medium is-resized has-custom-border"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/consult-bnn-200x300.jpg" alt="" class="wp-image-2161" style="border-top-left-radius:11px;border-top-right-radius:11px;border-bottom-left-radius:11px;border-bottom-right-radius:11px;aspect-ratio:0.9709819813300529;object-fit:cover;width:auto;height:268px"/></figure>
+<figure class="wp-block-image aligncenter size-medium is-resized has-custom-border"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/consult-bnn.jpg" alt="" class="wp-image-2161" style="border-top-left-radius:11px;border-top-right-radius:11px;border-bottom-left-radius:11px;border-bottom-right-radius:11px;aspect-ratio:0.9709819813300529;object-fit:cover;width:auto;height:268px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}},"typography":{"fontSize":"22px","textAlign":"center"}}} -->
@@ -80,7 +80,7 @@
 <!-- /wp:image -->
 
 <!-- wp:heading {"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}},"typography":{"fontSize":"22px","textAlign":"center"}}} -->
-<h2 class="wp-block-heading has-text-align-center" style="margin-top:var(--wp--preset--spacing--50);font-size:22px">Michael Carter</h2>
+<h2 class="wp-block-heading has-text-align-center" style="margin-top:var(--wp--preset--spacing--50);font-size:22px"><?php echo esc_html__('Michael Carte', 'consultora'); ?>r</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"has-base-color has-text-color has-link-color has-inter-font-family","style":{"typography":{"fontSize":"1.15rem","lineHeight":"1.6","textAlign":"center"},"elements":{"link":{"color":{"text":"var:preset|color|base"}}},"spacing":{"margin":{"top":"var:preset|spacing|20"}}},"textColor":"base"} -->
