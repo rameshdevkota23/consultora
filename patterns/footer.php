@@ -37,7 +37,7 @@
 
 <!-- wp:column {"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white"} -->
 <div class="wp-block-column has-white-color has-text-color has-link-color"><!-- wp:heading {"style":{"typography":{"fontSize":"21px","fontStyle":"normal","fontWeight":"700"}},"fontFamily":"hind"} -->
-<h2 class="wp-block-heading has-hind-font-family" style="font-size:21px;font-style:normal;font-weight:700"><?php echo esc_html__('Pages', 'consultora'); ?></h2>
+<h2 class="wp-block-heading has-hind-font-family" style="font-size:21px;font-style:normal;font-weight:700">Pages</h2>
 <!-- /wp:heading -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained"}} -->
@@ -79,6 +79,10 @@
 
 <!-- wp:paragraph -->
 <p><a href="#"><?php echo esc_html__('Frequently asked', 'consultora'); ?></a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"consultica-scrool-top"} -->
+<p class="consultica-scrool-top"></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -98,8 +102,8 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"location-icon","style":{"elements":{"link":{"color":{"text":"var:preset|color|primary"}}},"typography":{"fontSize":"15px"}},"textColor":"primary"} -->
-<p class="location-icon has-primary-color has-text-color has-link-color" style="font-size:15px"><?php echo esc_html__('dash london', 'consultora'); ?></p>
-<!-- /wp:paragraph --></div>
+<p class="location-icon has-primary-color has-text-color has-link-color" style="font-size:15px"><?php echo esc_html__('dash london</p>
+<!-- /wp:paragraph --></div>', 'consultora'); ?>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>

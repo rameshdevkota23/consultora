@@ -1,5 +1,5 @@
 /*
-Theme Name: Consultora
+Theme Name: Consultora Pro
 Theme URI: https://trendthemeswp.com/products/consultora/
 Author: Trendthemeswp 
 Author URI: https://trendthemeswp.com
@@ -372,15 +372,12 @@ form .wp-block-search__input {
   font-weight: 900;
   padding-right: 5px;
   font-size: 14px;
-  content: "\f879";
+  content: "\f095";
   cursor: pointer;
 }
-
 .horizental-line-header{
 	color: #2e2c2c1f;
 }
-
-
 .time-icon::before{
     cursor: pointer;
     color: var(--wp--preset--color--link-color);
@@ -416,7 +413,7 @@ form .wp-block-search__input {
 .wp-block-navigation__responsive-dialog
 .wp-block-navigation__responsive-container-content
 ul li.current-menu-item {
-    color: var(--wp--preset--color--assets-one);
+    color: var(--wp--preset--color--assets-six);
     text-decoration: underline;
     text-decoration-thickness: 2px;
     text-underline-offset: 5px;
@@ -428,7 +425,7 @@ ul li.current-menu-item {
 .wp-block-navigation__responsive-dialog
 .wp-block-navigation__responsive-container-content
 ul li a:hover{
-    color: var(--wp--preset--color--assets-one);
+    color: var(--wp--preset--color--assets-six);
     text-decoration: underline;
     text-decoration-thickness: 2px;
     text-underline-offset: 5px;
@@ -443,3 +440,53 @@ ul li a:hover{
   color: var(--wp--preset--color--assets-one);
   cursor: pointer;
 }
+.log::before {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  padding-right: 8px;
+  font-size: 16px;
+  content: "\f090";
+  color: var(--wp--preset--color--assets-one);
+  cursor: pointer;
+}
+.horizental-line-header{
+  color: #ededed1f!important;
+}
+
+/* scrool to top */
+.consultica-scrool-top::before{
+    font-size: 30px;
+    cursor: pointer;
+    background: var(--wp--preset--color--assets-one); 
+    color:  var(--wp--preset--color--assets-six);
+    font-family: "Font Awesome 5 Free";
+    font-weight: 600;
+    content: '\f077'; 
+    position: fixed;
+    bottom: 50px;
+    right: 30px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    z-index: 99;
+}
+/* scrool to top */
+
+/* sticky header start*/
+  @media screen and (min-width: 600px) {
+    .wb-header-wrapper.is-sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    background: #141421 !important;
+}
+    }
+ /* sticky header end */

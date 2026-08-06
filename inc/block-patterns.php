@@ -16,7 +16,8 @@
 function consultora_register_block_patterns()
 {
 	$block_pattern_categories = array(
-		'consultora' => array('label' => esc_html__('consultora', 'consultora')),
+		'consultora' => array('label' => esc_html__('Consultora', 'consultora')),
+		'consultora-pro' => array('label' => esc_html__('Consultora Pro', 'consultora'))
 	);
 
 	/**

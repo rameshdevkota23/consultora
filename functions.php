@@ -57,6 +57,8 @@ function consultora_styles() {
 	);
 
 	wp_enqueue_style('dashicons');
+	wp_enqueue_script('consultora-main-script', get_template_directory_uri() . '/assets/js/script.js', array('jquery'), '1.0.0', true);
+	wp_enqueue_script('consultora-custom.js', get_template_directory_uri() . '/assets/js/custom.js', array('jquery'), '1.0.0', true);
 }
 add_action('wp_enqueue_scripts', 'consultora_styles');
 // enqueue dashicons
@@ -72,6 +74,9 @@ function consultora_excerpt_length( $length ) {
 	return 20;
 }
 add_filter( 'excerpt_length', 'consultora_excerpt_length' );
+
+// tgm-plugin
+require get_template_directory() . '/inc/tgm-plugin/tgmpa-hook.php';
 
 // add block patterns
 require get_template_directory() . '/inc/block-patterns.php';
