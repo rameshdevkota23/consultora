@@ -58,7 +58,20 @@ function consultora_styles() {
 
 	wp_enqueue_style('dashicons');
 }
-add_action('wp_enqueue_scripts', 'consultora_styles');
+add_action('wp_enqueue_scripts', 'consultora_admin_styles');
+
+// admin style
+function consultora_admin_styles()
+{
+	wp_enqueue_style(
+		'consultora-admin-style',
+		get_template_directory_uri() . '/assets/css/theme-info.css',
+		[],
+		wp_get_theme()->get('Version')
+	);
+}
+add_action('admin_enqueue_scripts', 'consultora_admin_styles');
+
 // enqueue dashicons
 add_action('enqueue_block_assets', function (): void {
 	wp_enqueue_style('dashicons');
@@ -75,6 +88,9 @@ add_filter( 'excerpt_length', 'consultora_excerpt_length' );
 
 // add block patterns
 require get_template_directory() . '/inc/block-patterns.php';
+
+// admin Info
+require get_template_directory() . '/class/admin-info.php';
 
 /**
  * Register block styles.
