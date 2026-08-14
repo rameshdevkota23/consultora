@@ -12,7 +12,7 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: one-column, custom-colors, custom-menu, custom-logo, editor-style, featured-images, full-site-editing, block-patterns, sticky-post, threaded-comments, translation-ready, wide-blocks, block-styles, blog, portfolio
 
 == Description ==
-Consultora  is a modern Full Site Editing (FSE) WordPress theme designed for professional business and corporate websites. It provides flexible block-based customization, responsive layouts, and pre-built patterns and templates for essential business sections. The theme is optimized for speed and performance, offering a lightweight structure, secure and optimized code, and regular updates. It includes features like multiple header and footer layouts, sticky header, animation effects, advanced blocks, icon picker, gallery, contact form, full-width slider, back-to-top button, and Google Fonts support. With one-click demo importer, unlimited patterns and templates, style variations, responsive options, and translation-ready support, consultora makes it easy to create modern, fast, and fully customizable business websites.  Check the real demo:  https://demos.trendthemeswp.com/consultora
+Consultora is a Full Site Editing (FSE) WordPress theme created for professional business and corporate websites. It features flexible block customization, responsive layouts, and pre-designed patterns and templates for key business areas.  Check the real demo:  https://demos.trendthemeswp.com/consultora
 
 == Installation ==
 
