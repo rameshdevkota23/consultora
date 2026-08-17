@@ -5,8 +5,8 @@ Author: Trendthemeswp
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.0
-Stable tag: 1.0.0
-Version: 1.0.0
+Stable tag: 1.0.2
+Version: 1.0.2
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: one-column, custom-colors, custom-menu, custom-logo, editor-style, featured-images, full-site-editing, block-patterns, sticky-post, threaded-comments, translation-ready, wide-blocks, block-styles, blog, portfolio
@@ -64,3 +64,9 @@ Image for theme screenshot, Copyright Pxhere
 
 = 1.0.0 =
 * Initial release
+
+= 1.0.1 =
+* Admin Notice changed
+
+= 1.0.2 =
+* General Issues Fixed
